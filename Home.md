@@ -170,7 +170,8 @@ Furthermore, the project demonstrated successful communication with the server, 
 The weather station project showcased the power of combining hardware components and software programming to create a robust and user-friendly weather monitoring system. It provided a solid foundation for future enhancements, such as integrating additional sensors or expanding the system's capabilities through the use of advanced technologies like NFC or remote control via a Wi-Fi module.
 
 Overall, this weather station project offered a practical solution for monitoring and analyzing weather conditions, with potential applications in various settings such as personal weather tracking, agriculture, or environmental monitoring.
-===== Download =====
+
+## Download 
 In addition to the comprehensive description of the weather station project, I have prepared a zip file that contains all the necessary resources for a better understanding of the project. The zip file includes:
 
 **Code**: The complete Arduino code that was used to program the NodeMCU ESP8266 microcontroller and control the weather station functionality.
