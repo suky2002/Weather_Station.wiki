@@ -1,7 +1,7 @@
 
 # Weather Station
 
-===== Introduction =====
+## Introduction
 
 My project is a weather station that gathers information about temperature, humidity, and pressure, and then sends it to a server in a MySQL database. From that database, a dedicated web page can display the data for the station.
 
@@ -14,7 +14,7 @@ I believe that the project is useful for others because it provides accurate and
 
 
 
-===== General Description =====
+ ## General Description 
 +--------------------------+
 |     Weather Station      |
 +--------------------------+
@@ -53,7 +53,7 @@ I believe that the project is useful for others because it provides accurate and
 
 The NodeMCU with ESP8266 retrieves data from the Weather Click Sensor, which includes temperature, humidity, and pressure readings. This data is then displayed on the LCD Display. The NodeMCU with ESP8266 connects to the internet via Wi-Fi, allowing it to send the weather data to the MySQL Database for storage. The stored weather data can then be accessed and displayed on a web page.
 
-===== Hardware Design =====
+ ## Hardware Design 
 
 
 The **weather station** is composed of the following important **components**:
@@ -74,7 +74,7 @@ The **weather station** is composed of the following important **components**:
 The application firmware is developed using the Arduino IDE, which provides support for ESP8266 microcontrollers. It leverages various third-party libraries to enable specific functionalities and streamline the development process.
 
 
-=== Development Environment ===
+ ## Development Environment 
 
 The code is developed using the Arduino IDE, which supports ESP8266 microcontrollers.
 
@@ -87,7 +87,7 @@ The code is developed using the Arduino IDE, which supports ESP8266 microcontrol
   * Adafruit_BME280: Library for interacting with the BME280 sensor to read temperature, humidity, and pressure.
   * LiquidCrystal_I2C: Library for controlling the LCD display using the I2C protocol.
 
-=== Algorithms and Structures ===
+ ## Algorithms and Structures 
 
 The firmware code implements various algorithms and data structures to ensure efficient data processing and handling.
 
@@ -106,7 +106,8 @@ The firmware code implements various algorithms and data structures to ensure ef
   * Although the specifics of the database implementation (MySQL) are handled outside the firmware code, certain data structuring and organization are considered.
   * The firmware structures the data received from the sensor into suitable data structures (e.g., arrays, objects) to ensure efficient storage and retrieval in the database.
   * Algorithms may be implemented to handle data formatting, conversion, and encoding as required by the database.
-=== Integration with Django and MySQL ===
+
+ ### Integration with Django and MySQL 
 
 In addition to the firmware code, the project also involves integration with MySQL and Django for data storage and web application development, respectively.
 
@@ -123,7 +124,7 @@ The integration between the firmware code, MySQL, and Django allows for real-tim
 By combining the firmware code with Django and MySQL, I could create a comprehensive system that collects, stores, and presents sensor data, providing valuable insights and facilitating further analysis.
 
 
- ===== Results Achieved =====
+  ## Results Achieved 
 
 1. Sensor Data Acquisition:
 
@@ -157,7 +158,7 @@ By combining the firmware code with Django and MySQL, I could create a comprehen
 '''Description:''' The weather station project implemented a server-side component, likely using Django, to receive and store the transmitted sensor data. 
 
 
-===== Conclusion =====
+ ## Conclusion 
 In conclusion, the weather station project successfully utilized the NodeMCU ESP8266 microcontroller along with various components such as the BME280 sensor, LCD display, and Wi-Fi module to create a functional and efficient weather monitoring system.
 
 The NodeMCU acted as the central control unit, collecting temperature, humidity, pressure, and altitude data from the BME280 sensor. The acquired data was then displayed on the LCD screen, providing real-time weather information to users.
