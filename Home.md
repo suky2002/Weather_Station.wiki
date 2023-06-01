@@ -69,8 +69,8 @@ The **weather station** is composed of the following important **components**:
 
   * The "heart" of this device is the NodeMCU v.1 board with an ESP8266 microprocessor from the RISC family based on the Tensilica Xtensa 32-bit design. It "beats" at a frequency between 80MHz and 160MHz (we can compare it to 8MHz-16MHz for the 8-bit Arduino UNO) and offers much more RAM (32KB instruction, 32KB instruction cache, 80KB user-data, 16 KB ETS system-data) and Flash (4MB). For comparison, the Arduino UNO has 2KB RAM and 32KB Flash. For my application, the most important feature is that this board has wireless connectivity at 2.4GHz on IEEE 802.11 b/g/n Wi-Fi standards. Programming this board can also be done wirelessly (OTA - over the air) without requiring direct connection to a PC, but a power source of 3V-5V (battery) will be required to provide power to it.
 
-===== Software Design =====
-=== Description of the Application Firmware ===
+ ## Software Design 
+ **Description of the Application Firmware **
 The application firmware is developed using the Arduino IDE, which provides support for ESP8266 microcontrollers. It leverages various third-party libraries to enable specific functionalities and streamline the development process.
 
 
@@ -78,7 +78,7 @@ The application firmware is developed using the Arduino IDE, which provides supp
 
 The code is developed using the Arduino IDE, which supports ESP8266 microcontrollers.
 
-=== Third-Party Libraries ===
+ **Third-Party Libraries **
 
   * ESP8266WiFi: This library provides the necessary functions to connect to a Wi-Fi network.
   * ESP8266HTTPClient: It allows making HTTP requests to send data to the server.
