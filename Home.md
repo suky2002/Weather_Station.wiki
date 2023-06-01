@@ -1,4 +1,4 @@
-//[[sorana_elena.ion@stud.fils.upb.ro|Sorana-Elena ION (125961)]] 2023/05/06 16:32//
+
 ====== Weather Station ======
 
 ===== Introduction =====
@@ -158,7 +158,6 @@ By combining the firmware code with Django and MySQL, I could create a comprehen
 '''Description:''' The weather station project implemented a server-side component, likely using Django, to receive and store the transmitted sensor data. 
 
 
-{{ :pm:prj2023:avaduva:poza3.jpeg?600 |}}{{ :pm:prj2023:avaduva:poza1.jpeg?600 |}}{{ :pm:prj2023:avaduva:poza2.jpeg?600 |}}{{ :pm:prj2023:avaduva:poza6.jpeg?600 |}}{{ :pm:prj2023:avaduva:poza5.jpeg?600 |}}{{ :pm:prj2023:avaduva:picture0.png?600 |}}{{ :pm:prj2023:avaduva:poza4.jpeg?600 |}}
 ===== Conclusion =====
 In conclusion, the weather station project successfully utilized the NodeMCU ESP8266 microcontroller along with various components such as the BME280 sensor, LCD display, and Wi-Fi module to create a functional and efficient weather monitoring system.
 
