@@ -62,7 +62,6 @@ The **weather station** is composed of the following important **components**:
   - A triple sensor for temperature, humidity, and pressure;
   - A NodeMCU v.1 board with ESP 8266 processor;
 
-{{ :pm:prj2023:avaduva:components.png?200 |}}
 
   * The LCD screen can display 40 characters on 4 lines. To send the information that needs to be displayed, I will use the I<sup>2</sup>c protocol, which requires only 2 signal wires: SDA (for data) and SCL (for clock). Of course, for powering the screen, an additional 2 wires are needed: VCC (from 3V to 5V) and GND. 
 
